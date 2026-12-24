@@ -59,7 +59,7 @@ The attachment was created with VLAN 100, IP spoofing off (`ais false`), infrast
 
 In the IBM Cloud console, open Bare metal servers, select the server and open the Networking tab. The page lists the PCI interface of the host and one VLAN (100) interface for each guest, each with its reserved IP address. A guest that you added earlier is in the list as well. The page also shows how many network attachments the server can hold: this server showed "Using 6 of 256 available network attachments".
 
-![The IBM Cloud Networking tab of the bare metal server pve-spike-bm-01 with six network attachments: the PCI interface pci1-mgmt at 10.250.4.200 and VLAN 100 interfaces for guest2 (10.250.4.213, floating IP 149.81.0.70), guest3, hostvlan, testvm and worker, with the text Using 6 of 256 available network attachments](../images/console/ibm-bare-metal-networking-six-attachments.jpg)
+![The IBM Cloud Networking tab of the bare metal server pve-spike-bm-01 with six network attachments: the PCI interface pci1-mgmt at 10.250.4.200 and VLAN 100 interfaces for guest2 (10.250.4.213, floating IP 203.0.113.70), guest3, hostvlan, testvm and worker, with the text Using 6 of 256 available network attachments](../images/console/ibm-bare-metal-networking-six-attachments.jpg)
 
 Figure 1. The network attachments of the server.
 
